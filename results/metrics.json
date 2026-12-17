@@ -1,0 +1,986 @@
+{
+  "dataset": {
+    "url": "https://files.grouplens.org/datasets/movielens/ml-1m.zip",
+    "sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+    "ratings": 1000209,
+    "users": 6040,
+    "catalog_movies": 3883,
+    "rated_movies": 3706,
+    "genre_features": 18,
+    "duplicates": 0,
+    "positives": 575281,
+    "density": 0.044683625622312845,
+    "first": "2000-04-25 23:05:32 UTC",
+    "last": "2003-02-28 17:49:50 UTC",
+    "rating_counts": {
+      "1": 56174,
+      "2": 107557,
+      "3": 261197,
+      "4": 348971,
+      "5": 226310
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "settings": {
+    "k": 20,
+    "seed": 20261216,
+    "positive_rating": 4.0,
+    "min_user_history": 3,
+    "half_life_days": 180,
+    "neighbors": 40,
+    "shrinkage": 10,
+    "targets_in_initial_training": 34198,
+    "initial_training_rows": 301061,
+    "targets_in_final_training": 47552,
+    "final_training_rows": 420235
+  },
+  "snapshots": [
+    {
+      "name": "train_1",
+      "start": "2000-08-03 11:37:17 UTC",
+      "stop_exclusive": "2000-08-16 04:58:12 UTC",
+      "past_ratings": 250052,
+      "window_ratings": 100020,
+      "window_positives": 56535,
+      "cold_item_positives": 106,
+      "low_history_positives_among_warm_items": 52073,
+      "target_positives": 4356,
+      "eligible_movies": 3346,
+      "head_movies": 670,
+      "head_positives": 2699,
+      "evaluated_users": 145,
+      "median_candidates": 3202.0,
+      "median_targets": 9.0
+    },
+    {
+      "name": "train_2",
+      "start": "2000-08-16 04:58:12 UTC",
+      "stop_exclusive": "2000-09-24 16:23:26 UTC",
+      "past_ratings": 350072,
+      "window_ratings": 100022,
+      "window_positives": 57916,
+      "cold_item_positives": 162,
+      "low_history_positives_among_warm_items": 50075,
+      "target_positives": 7679,
+      "eligible_movies": 3417,
+      "head_movies": 684,
+      "head_positives": 4729,
+      "evaluated_users": 271,
+      "median_candidates": 3261.0,
+      "median_targets": 8.0
+    },
+    {
+      "name": "train_3",
+      "start": "2000-09-24 16:23:26 UTC",
+      "stop_exclusive": "2000-11-16 18:03:36 UTC",
+      "past_ratings": 450094,
+      "window_ratings": 100020,
+      "window_positives": 59675,
+      "cold_item_positives": 235,
+      "low_history_positives_among_warm_items": 52891,
+      "target_positives": 6549,
+      "eligible_movies": 3513,
+      "head_movies": 703,
+      "head_positives": 3897,
+      "evaluated_users": 307,
+      "median_candidates": 3323.0,
+      "median_targets": 7.0
+    },
+    {
+      "name": "train_4",
+      "start": "2000-11-16 18:03:36 UTC",
+      "stop_exclusive": "2000-11-20 21:00:34 UTC",
+      "past_ratings": 550114,
+      "window_ratings": 100021,
+      "window_positives": 58590,
+      "cold_item_positives": 23,
+      "low_history_positives_among_warm_items": 57169,
+      "target_positives": 1398,
+      "eligible_movies": 3559,
+      "head_movies": 712,
+      "head_positives": 959,
+      "evaluated_users": 79,
+      "median_candidates": 3396.0,
+      "median_targets": 8.0
+    },
+    {
+      "name": "train_5",
+      "start": "2000-11-20 21:00:34 UTC",
+      "stop_exclusive": "2000-11-26 06:42:19 UTC",
+      "past_ratings": 650135,
+      "window_ratings": 100016,
+      "window_positives": 56469,
+      "cold_item_positives": 8,
+      "low_history_positives_among_warm_items": 42245,
+      "target_positives": 14216,
+      "eligible_movies": 3594,
+      "head_movies": 719,
+      "head_positives": 9293,
+      "evaluated_users": 266,
+      "median_candidates": 3493.0,
+      "median_targets": 23.0
+    },
+    {
+      "name": "validation",
+      "start": "2000-11-26 06:42:19 UTC",
+      "stop_exclusive": "2000-12-10 04:20:54 UTC",
+      "past_ratings": 750151,
+      "window_ratings": 100026,
+      "window_positives": 56036,
+      "cold_item_positives": 5,
+      "low_history_positives_among_warm_items": 42677,
+      "target_positives": 13354,
+      "eligible_movies": 3651,
+      "head_movies": 731,
+      "head_positives": 8909,
+      "evaluated_users": 392,
+      "median_candidates": 3502.5,
+      "median_targets": 10.0
+    },
+    {
+      "name": "test_1",
+      "start": "2000-12-10 04:20:54 UTC",
+      "stop_exclusive": "2001-02-05 07:38:08 UTC",
+      "past_ratings": 850177,
+      "window_ratings": 75016,
+      "window_positives": 42578,
+      "cold_item_positives": 6,
+      "low_history_positives_among_warm_items": 24804,
+      "target_positives": 17768,
+      "eligible_movies": 3669,
+      "head_movies": 734,
+      "head_positives": 11828,
+      "evaluated_users": 709,
+      "median_candidates": 3499.0,
+      "median_targets": 8.0
+    },
+    {
+      "name": "test_2",
+      "start": "2001-02-05 07:38:08 UTC",
+      "stop_exclusive": "2003-02-28 17:49:51 UTC",
+      "past_ratings": 925193,
+      "window_ratings": 75016,
+      "window_positives": 40574,
+      "cold_item_positives": 39,
+      "low_history_positives_among_warm_items": 617,
+      "target_positives": 39918,
+      "eligible_movies": 3683,
+      "head_movies": 737,
+      "head_positives": 25490,
+      "evaluated_users": 1010,
+      "median_candidates": 3515.0,
+      "median_targets": 21.0
+    }
+  ],
+  "tuning": {
+    "LogisticNoTime": [
+      {
+        "l2": 0.001,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.11187009958665345,
+        "ndcg": 0.1741180731439963,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 1.0,
+        "coverage": 0.06135305395781977,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.20673971476672606
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.1686811328735413
+          }
+        ]
+      },
+      {
+        "l2": 0.01,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.1130070199039946,
+        "ndcg": 0.17419089126533613,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 0.9998724489795918,
+        "coverage": 0.06272254176937825,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.20219182359342153
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.16952406921065521
+          }
+        ]
+      },
+      {
+        "l2": 0.1,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.11745126513367077,
+        "ndcg": 0.17343299747207228,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 0.9996173469387756,
+        "coverage": 0.06299643933168995,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.19879174322470147
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.16920653984663409
+          }
+        ]
+      },
+      {
+        "l2": 1.0,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.11643319531953088,
+        "ndcg": 0.17140653127917713,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 0.9994897959183674,
+        "coverage": 0.06053136127088469,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.19789330433027771
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.16699206910399372
+          }
+        ]
+      }
+    ],
+    "LogisticTime": [
+      {
+        "l2": 0.001,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.11215943070160184,
+        "ndcg": 0.17541301112702312,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 1.0,
+        "coverage": 0.059435771021637905,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.21321462286172665
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.16911274250457256
+          }
+        ]
+      },
+      {
+        "l2": 0.01,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.11250252272312013,
+        "ndcg": 0.175010456981143,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 1.0,
+        "coverage": 0.05888797589701451,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.20957006234132747
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.1692505227544456
+          }
+        ]
+      },
+      {
+        "l2": 0.1,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.11244655206621323,
+        "ndcg": 0.17507254838063763,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 1.0,
+        "coverage": 0.05751848808545604,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.20854894822172285
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.16949314840712343
+          }
+        ]
+      },
+      {
+        "l2": 1.0,
+        "users": 392,
+        "user_windows": 392,
+        "recall": 0.11338127020691216,
+        "ndcg": 0.17390690239255294,
+        "tail_recall": 0.0,
+        "tail_user_windows": 315,
+        "head_exposure": 1.0,
+        "coverage": 0.05532730758696248,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 56,
+            "ndcg": 0.20965995903800108
+          },
+          {
+            "history": "31+",
+            "user_windows": 336,
+            "ndcg": 0.16794805961831155
+          }
+        ]
+      }
+    ]
+  },
+  "cap_validation": [
+    {
+      "cap": 20,
+      "users": 392,
+      "user_windows": 392,
+      "recall": 0.11215943070160184,
+      "ndcg": 0.17541301112702312,
+      "tail_recall": 0.0,
+      "tail_user_windows": 315,
+      "head_exposure": 1.0,
+      "coverage": 0.059435771021637905,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 56,
+          "ndcg": 0.21321462286172665
+        },
+        {
+          "history": "31+",
+          "user_windows": 336,
+          "ndcg": 0.16911274250457256
+        }
+      ]
+    },
+    {
+      "cap": 18,
+      "users": 392,
+      "user_windows": 392,
+      "recall": 0.11666829192411123,
+      "ndcg": 0.17301218833741802,
+      "tail_recall": 0.02701614948546964,
+      "tail_user_windows": 315,
+      "head_exposure": 0.9000000000000001,
+      "coverage": 0.08271706381813201,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 56,
+          "ndcg": 0.21177055781261736
+        },
+        {
+          "history": "31+",
+          "user_windows": 336,
+          "ndcg": 0.16655246009155145
+        }
+      ]
+    },
+    {
+      "cap": 16,
+      "users": 392,
+      "user_windows": 392,
+      "recall": 0.112362516798888,
+      "ndcg": 0.16753037701235665,
+      "tail_recall": 0.04061305454586028,
+      "tail_user_windows": 315,
+      "head_exposure": 0.8,
+      "coverage": 0.09066009312517119,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 56,
+          "ndcg": 0.20549511588998698
+        },
+        {
+          "history": "31+",
+          "user_windows": 336,
+          "ndcg": 0.1612029205327516
+        }
+      ]
+    },
+    {
+      "cap": 14,
+      "users": 392,
+      "user_windows": 392,
+      "recall": 0.1044287005598824,
+      "ndcg": 0.1605975179603915,
+      "tail_recall": 0.051788836365328064,
+      "tail_user_windows": 315,
+      "head_exposure": 0.7,
+      "coverage": 0.09367296631059983,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 56,
+          "ndcg": 0.19858069381587237
+        },
+        {
+          "history": "31+",
+          "user_windows": 336,
+          "ndcg": 0.1542669886511447
+        }
+      ]
+    },
+    {
+      "cap": 12,
+      "users": 392,
+      "user_windows": 392,
+      "recall": 0.09406163177331481,
+      "ndcg": 0.15334135560365114,
+      "tail_recall": 0.06296717545610143,
+      "tail_user_windows": 315,
+      "head_exposure": 0.5999999999999999,
+      "coverage": 0.09668583949602849,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 56,
+          "ndcg": 0.19079903585255395
+        },
+        {
+          "history": "31+",
+          "user_windows": 336,
+          "ndcg": 0.14709840889550066
+        }
+      ]
+    },
+    {
+      "cap": 10,
+      "users": 392,
+      "user_windows": 392,
+      "recall": 0.09078421452414052,
+      "ndcg": 0.14577949090278045,
+      "tail_recall": 0.07562989218194606,
+      "tail_user_windows": 315,
+      "head_exposure": 0.5,
+      "coverage": 0.1013420980553273,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 56,
+          "ndcg": 0.1798905629868774
+        },
+        {
+          "history": "31+",
+          "user_windows": 336,
+          "ndcg": 0.14009431222209762
+        }
+      ]
+    },
+    {
+      "cap": 8,
+      "users": 392,
+      "user_windows": 392,
+      "recall": 0.08522556499202066,
+      "ndcg": 0.13754870121403415,
+      "tail_recall": 0.0809117336527913,
+      "tail_user_windows": 315,
+      "head_exposure": 0.4,
+      "coverage": 0.10627225417693782,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 56,
+          "ndcg": 0.16693444589199183
+        },
+        {
+          "history": "31+",
+          "user_windows": 336,
+          "ndcg": 0.13265107710104124
+        }
+      ]
+    }
+  ],
+  "chosen_cap": 16,
+  "selected_l2": {
+    "LogisticNoTime": 0.01,
+    "LogisticTime": 0.001
+  },
+  "standardized_coefficients": {
+    "LogisticNoTime": {
+      "popularity": 0.7916654547399999,
+      "like_rate": 0.25979884355937355,
+      "userknn": 0.62774850910856,
+      "genre_affinity": 0.10108524494086982
+    },
+    "LogisticTime": {
+      "popularity": 0.29504577030093077,
+      "recent_popularity": 0.7118457866855602,
+      "like_rate": 0.2456514788778029,
+      "userknn": 0.6073470375216806,
+      "genre_affinity": 0.06647591916393747,
+      "recent_genre_affinity": 0.06782270358665113
+    }
+  },
+  "test_by_window": {
+    "test_1": {
+      "MostPop": {
+        "users": 709,
+        "user_windows": 709,
+        "recall": 0.08639204691797939,
+        "ndcg": 0.12149878499680326,
+        "tail_recall": 0.0,
+        "tail_user_windows": 590,
+        "head_exposure": 1.0,
+        "coverage": 0.059689288634505316,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 74,
+            "ndcg": 0.18242928058651792
+          },
+          {
+            "history": "31+",
+            "user_windows": 635,
+            "ndcg": 0.11439822330603339
+          }
+        ]
+      },
+      "RecentPop": {
+        "users": 709,
+        "user_windows": 709,
+        "recall": 0.09325642977685988,
+        "ndcg": 0.12502458979997788,
+        "tail_recall": 0.0,
+        "tail_user_windows": 590,
+        "head_exposure": 1.0,
+        "coverage": 0.0580539656582175,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 74,
+            "ndcg": 0.18847998638552446
+          },
+          {
+            "history": "31+",
+            "user_windows": 635,
+            "ndcg": 0.11762978767819764
+          }
+        ]
+      },
+      "UserKNN": {
+        "users": 709,
+        "user_windows": 709,
+        "recall": 0.11173560117810905,
+        "ndcg": 0.14594530805709424,
+        "tail_recall": 0.0012747205607795539,
+        "tail_user_windows": 590,
+        "head_exposure": 0.9923131170662904,
+        "coverage": 0.1635322976287817,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 74,
+            "ndcg": 0.20938561409636586
+          },
+          {
+            "history": "31+",
+            "user_windows": 635,
+            "ndcg": 0.13855226451865946
+          }
+        ]
+      },
+      "LogisticNoTime": {
+        "users": 709,
+        "user_windows": 709,
+        "recall": 0.11292904866547362,
+        "ndcg": 0.15085133403641526,
+        "tail_recall": 0.0,
+        "tail_user_windows": 590,
+        "head_exposure": 1.0,
+        "coverage": 0.07413464159171436,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 74,
+            "ndcg": 0.22194396756450888
+          },
+          {
+            "history": "31+",
+            "user_windows": 635,
+            "ndcg": 0.1425665232000705
+          }
+        ]
+      },
+      "LogisticTime": {
+        "users": 709,
+        "user_windows": 709,
+        "recall": 0.11454270942407538,
+        "ndcg": 0.14984982098710517,
+        "tail_recall": 0.0,
+        "tail_user_windows": 590,
+        "head_exposure": 1.0,
+        "coverage": 0.07113654946852004,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 74,
+            "ndcg": 0.22294972333345098
+          },
+          {
+            "history": "31+",
+            "user_windows": 635,
+            "ndcg": 0.14133109220973575
+          }
+        ]
+      },
+      "HeadCap": {
+        "users": 709,
+        "user_windows": 709,
+        "recall": 0.10871671181485772,
+        "ndcg": 0.14205371990677632,
+        "tail_recall": 0.026137616938125472,
+        "tail_user_windows": 590,
+        "head_exposure": 0.7999999999999997,
+        "coverage": 0.10220768601798855,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 74,
+            "ndcg": 0.21225712205526123
+          },
+          {
+            "history": "31+",
+            "user_windows": 635,
+            "ndcg": 0.13387253603435445
+          }
+        ]
+      }
+    },
+    "test_2": {
+      "MostPop": {
+        "users": 1010,
+        "user_windows": 1010,
+        "recall": 0.08995660242149026,
+        "ndcg": 0.17736331413688822,
+        "tail_recall": 0.0,
+        "tail_user_windows": 904,
+        "head_exposure": 1.0,
+        "coverage": 0.06597882161281564,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 102,
+            "ndcg": 0.21718947626103613
+          },
+          {
+            "history": "31+",
+            "user_windows": 908,
+            "ndcg": 0.17288945010972623
+          }
+        ]
+      },
+      "RecentPop": {
+        "users": 1010,
+        "user_windows": 1010,
+        "recall": 0.09399044643267424,
+        "ndcg": 0.17873112382559403,
+        "tail_recall": 0.0,
+        "tail_user_windows": 904,
+        "head_exposure": 1.0,
+        "coverage": 0.06543578604398588,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 102,
+            "ndcg": 0.21561388909758644
+          },
+          {
+            "history": "31+",
+            "user_windows": 908,
+            "ndcg": 0.17458790570032617
+          }
+        ]
+      },
+      "UserKNN": {
+        "users": 1010,
+        "user_windows": 1010,
+        "recall": 0.12054190852096883,
+        "ndcg": 0.2153526432456552,
+        "tail_recall": 0.002875589578119957,
+        "tail_user_windows": 904,
+        "head_exposure": 0.9917821782178218,
+        "coverage": 0.18055932663589466,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 102,
+            "ndcg": 0.2522242064199678
+          },
+          {
+            "history": "31+",
+            "user_windows": 908,
+            "ndcg": 0.2112106835058095
+          }
+        ]
+      },
+      "LogisticNoTime": {
+        "users": 1010,
+        "user_windows": 1010,
+        "recall": 0.11511695588225897,
+        "ndcg": 0.21176167739723595,
+        "tail_recall": 0.0,
+        "tail_user_windows": 904,
+        "head_exposure": 0.9999009900990099,
+        "coverage": 0.07792560412707032,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 102,
+            "ndcg": 0.2545706326996192
+          },
+          {
+            "history": "31+",
+            "user_windows": 908,
+            "ndcg": 0.2069527418896995
+          }
+        ]
+      },
+      "LogisticTime": {
+        "users": 1010,
+        "user_windows": 1010,
+        "recall": 0.11477986669410514,
+        "ndcg": 0.21130793074834373,
+        "tail_recall": 0.0,
+        "tail_user_windows": 904,
+        "head_exposure": 1.0,
+        "coverage": 0.07439587292967689,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 102,
+            "ndcg": 0.25401516525904766
+          },
+          {
+            "history": "31+",
+            "user_windows": 908,
+            "ndcg": 0.2065104220257757
+          }
+        ]
+      },
+      "HeadCap": {
+        "users": 1010,
+        "user_windows": 1010,
+        "recall": 0.10673034095819997,
+        "ndcg": 0.2007426684087755,
+        "tail_recall": 0.028787694839590854,
+        "tail_user_windows": 904,
+        "head_exposure": 0.8000000000000002,
+        "coverage": 0.11485202280749389,
+        "ndcg_by_history": [
+          {
+            "history": "3-30",
+            "user_windows": 102,
+            "ndcg": 0.23958228657444436
+          },
+          {
+            "history": "31+",
+            "user_windows": 908,
+            "ndcg": 0.19637962760161887
+          }
+        ]
+      }
+    }
+  },
+  "test": {
+    "MostPop": {
+      "users": 1236,
+      "user_windows": 1719,
+      "recall": 0.08848640471818066,
+      "ndcg": 0.15432203946538142,
+      "tail_recall": 0.0,
+      "tail_user_windows": 1494,
+      "head_exposure": 1.0,
+      "coverage": 0.06706489275047516,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 176,
+          "ndcg": 0.2025743939887955
+        },
+        {
+          "history": "31+",
+          "user_windows": 1543,
+          "ndcg": 0.14881820641540028
+        }
+      ]
+    },
+    "RecentPop": {
+      "users": 1236,
+      "user_windows": 1719,
+      "recall": 0.0936877019248369,
+      "ndcg": 0.15657991229321364,
+      "tail_recall": 0.0,
+      "tail_user_windows": 1494,
+      "head_exposure": 1.0,
+      "coverage": 0.06679337496606028,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 176,
+          "ndcg": 0.20420531636637856
+        },
+        {
+          "history": "31+",
+          "user_windows": 1543,
+          "ndcg": 0.15114759141383777
+        }
+      ]
+    },
+    "UserKNN": {
+      "users": 1236,
+      "user_windows": 1719,
+      "recall": 0.11690975499793942,
+      "ndcg": 0.18672565043082698,
+      "tail_recall": 0.0022433856154487138,
+      "tail_user_windows": 1494,
+      "head_exposure": 0.9920011634671321,
+      "coverage": 0.19467825142546838,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 176,
+          "ndcg": 0.23421252555663516
+        },
+        {
+          "history": "31+",
+          "user_windows": 1543,
+          "ndcg": 0.18130913064978857
+        }
+      ]
+    },
+    "LogisticNoTime": {
+      "users": 1236,
+      "user_windows": 1719,
+      "recall": 0.11421455552350339,
+      "ndcg": 0.18663926120013188,
+      "tail_recall": 0.0,
+      "tail_user_windows": 1494,
+      "head_exposure": 0.9999418266433974,
+      "coverage": 0.08226988867770839,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 176,
+          "ndcg": 0.24085260304053877
+        },
+        {
+          "history": "31+",
+          "user_windows": 1543,
+          "ndcg": 0.1804554969979857
+        }
+      ]
+    },
+    "LogisticTime": {
+      "users": 1236,
+      "user_windows": 1719,
+      "recall": 0.11468205139192299,
+      "ndcg": 0.1859595887933012,
+      "tail_recall": 0.0,
+      "tail_user_windows": 1494,
+      "head_exposure": 1.0,
+      "coverage": 0.07874015748031496,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 176,
+          "ndcg": 0.24095355899487633
+        },
+        {
+          "history": "31+",
+          "user_windows": 1543,
+          "ndcg": 0.17968678337821542
+        }
+      ]
+    },
+    "HeadCap": {
+      "users": 1236,
+      "user_windows": 1719,
+      "recall": 0.10754961782694362,
+      "ndcg": 0.1765364645181895,
+      "tail_recall": 0.02774114466431336,
+      "tail_user_windows": 1494,
+      "head_exposure": 0.8000000000000002,
+      "coverage": 0.12218300298669563,
+      "ndcg_by_history": [
+        {
+          "history": "3-30",
+          "user_windows": 176,
+          "ndcg": 0.22809329694706057
+        },
+        {
+          "history": "31+",
+          "user_windows": 1543,
+          "ndcg": 0.17065571111087816
+        }
+      ]
+    }
+  },
+  "paired_test_ndcg": [
+    {
+      "a": "LogisticTime",
+      "b": "LogisticNoTime",
+      "delta": -0.0006796724068307135,
+      "lo95": -0.0017532427672554707,
+      "hi95": 0.0004071995011715846
+    },
+    {
+      "a": "LogisticTime",
+      "b": "UserKNN",
+      "delta": -0.0007660616375257842,
+      "lo95": -0.005829612130754927,
+      "hi95": 0.00445781694807971
+    },
+    {
+      "a": "LogisticTime",
+      "b": "RecentPop",
+      "delta": 0.02937967650008752,
+      "lo95": 0.025382494722036457,
+      "hi95": 0.0333243671123169
+    },
+    {
+      "a": "HeadCap",
+      "b": "LogisticTime",
+      "delta": -0.009423124275111721,
+      "lo95": -0.011112278401512387,
+      "hi95": -0.007702300369706412
+    }
+  ]
+}
